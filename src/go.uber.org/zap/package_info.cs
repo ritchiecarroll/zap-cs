@@ -300,7 +300,7 @@ public static partial class zap_package
     // one witness per (pointer, constraint) pair are declared once here, so every use names the same type.
 
     // <ShapeWitnesses>
-    public interface ObjectMarshalerPtrΔshape<TΔself, T> { static abstract error MarshalLogObject(TΔself self, global::go.go.uber.org.zap.zapcore_package.ObjectEncoder p0); }
+    public interface ObjectMarshalerPtrΔshape<TΔself, T> : zapcoreꓸObjectMarshalerΔshape<TΔself> {  }
     public interface fmtꓸStringerΔshape<T> { static abstract @string String(T self); }
     public interface zapcoreꓸObjectMarshalerΔshape<T> { static abstract error MarshalLogObject(T self, global::go.go.uber.org.zap.zapcore_package.ObjectEncoder p0); }
     public readonly partial struct ObjectMarshalerPtrΔshapeDyn<TΔself, T> : ObjectMarshalerPtrΔshape<TΔself, T> { static global::System.Func<TΔself, global::go.go.uber.org.zap.zapcore_package.ObjectEncoder, error> ᴛMarshalLogObject; public static error MarshalLogObject(TΔself self, global::go.go.uber.org.zap.zapcore_package.ObjectEncoder p0) => global::go.golib.GoShapeWitness.Bind(ref ᴛMarshalLogObject, typeof(TΔself), "MarshalLogObject")(self, p0); }

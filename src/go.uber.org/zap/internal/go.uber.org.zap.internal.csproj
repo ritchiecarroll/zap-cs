@@ -34,7 +34,9 @@
     <InterceptorsNamespaces>$(InterceptorsNamespaces);go2cs.Interceptors</InterceptorsNamespaces>
     <WarningsAsErrors>$(WarningsAsErrors);CS8032;CS8034;CS8784;CS8785;CS9057</WarningsAsErrors>
     <!-- What this package's conversion is a function of; nugetgo-pack.ps1 checks its validation proof names the same -->
-    <GoInputDigest>sha256-87a30bab92d867d732e7da0779aab3d49cbe37a0f08594874af4591dfeb8b2e2</GoInputDigest>
+    <GoInputDigest>sha256-571519de2aae58b13d01a0acdc541c13f1a3b2e7ec5ede0e94d2dfece78c73ce</GoInputDigest>
+    <!-- The go2cs release that converted this package; go.lib stops a build against go.* packages it is too old for (GO2CS3005) -->
+    <GoConvertedWith>1.26.12.2</GoConvertedWith>
   </PropertyGroup>
 
   <!-- Build outputs are copied to $(OutDir), so this default must also defer to an explicit

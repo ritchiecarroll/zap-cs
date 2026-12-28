@@ -11,18 +11,18 @@ Both sides of every reading were built with `-tags purego,safe,noasm`; the conve
 
 | Package | Matched | Disclosed | Input digest | Proof |
 |:--|--:|--:|:--|:--|
-| `go.uber.org/zap` | 369 | 0 | `sha256-d3043c98b88a0556c68a56dbdbe39350ee844a2034ff83502a100f7f9c559d81` | [index.md](index.md) |
-| `go.uber.org/zap/buffer` | 14 | 0 | `sha256-463e2cb150d3bcccacd174e754f3f71d64f08b2a7a38730e075198fc752c87b4` | [buffer.md](buffer.md) |
-| `go.uber.org/zap/internal/color` | 1 | 0 | `sha256-97a1290101ab46f0bdc3ef9fc176f6146e43e6fdb7eed0f58161f952cbc1ecea` | [internal/color.md](internal/color.md) |
-| `go.uber.org/zap/internal/exit` | 1 | 0 | `sha256-696ca38816f0c1e0acda5db0cdfabe683f2acef05c46ddbbf94738480e28ce25` | [internal/exit.md](internal/exit.md) |
-| `go.uber.org/zap/internal/pool` | 2 | 0 | `sha256-7ca31c30d096679ab370c5f9313ef04cba3aa3a978226a49acb2107169117e24` | [internal/pool.md](internal/pool.md) |
-| `go.uber.org/zap/internal/stacktrace` | 4 | 0 | `sha256-5f8825385cd949f0ae81eb9865248dbd37b5c5a3ab26ea66f622e8da55d98c70` | [internal/stacktrace.md](internal/stacktrace.md) |
-| `go.uber.org/zap/internal/ztest` | 3 | 0 | `sha256-083358d8aac52b3865639a9aad9f3f76539c24cb41b91e829701287b26593e8a` | [internal/ztest.md](internal/ztest.md) |
-| `go.uber.org/zap/zapcore` | 324 | 0 | `sha256-8cad96edbf77d6d8a47c4ee3f5f2bbbfe5eb6c2094d3cb8e4aa6b01e53a33b6a` | [zapcore.md](zapcore.md) |
-| `go.uber.org/zap/zapgrpc` | 35 | 0 | `sha256-96b5666afe0f5842de9d92acaf21ca37ae5f2a79fe1f1452eb91b147fa88cc08` | [zapgrpc.md](zapgrpc.md) |
-| `go.uber.org/zap/zapio` | 12 | 0 | `sha256-6034ae7176e31c002e63cbe69928cd5d8e18aedbfe67d1ebeb1c57f76f25072a` | [zapio.md](zapio.md) |
-| `go.uber.org/zap/zaptest` | 12 | 0 | `sha256-017c9ba01f2e480c8f3956a6c804b92c83756d2c547da6e2ee14b67f9035afaa` | [zaptest.md](zaptest.md) |
-| `go.uber.org/zap/zaptest/observer` | 9 | 0 | `sha256-e325b5a211023f31c90c0cfbb035768a51c74628e75ef28d5d3de04f536dd4a4` | [zaptest/observer.md](zaptest/observer.md) |
+| `go.uber.org/zap` | 369 | 0 | `sha256-6e0d84d9403bb3c7191a7ad4f1ad1d102be3887a4dbd1953ec9adf35d74241c0` | [index.md](index.md) |
+| `go.uber.org/zap/buffer` | 14 | 0 | `sha256-02b1a8aff279367645b64b40820b41e7fcea0afc4a06b25ee98f4e4b1378d0cc` | [buffer.md](buffer.md) |
+| `go.uber.org/zap/internal/color` | 1 | 0 | `sha256-0bfcfc621ede0e13cf4ec6c94f2e7dc117f3c9c4b2f933de3fd2ba25a91ce040` | [internal/color.md](internal/color.md) |
+| `go.uber.org/zap/internal/exit` | 1 | 0 | `sha256-072c83d2f1c878792c8d9856050011d533ab7be4a0e674130bf65493facad4ff` | [internal/exit.md](internal/exit.md) |
+| `go.uber.org/zap/internal/pool` | 2 | 0 | `sha256-22efe785603c5c9d568bd97ba2b231143ddacf9c150dffe893b4d0c8ca340515` | [internal/pool.md](internal/pool.md) |
+| `go.uber.org/zap/internal/stacktrace` | 4 | 0 | `sha256-15c75116ae299e82046c993af1772371c9000a4dbe40a273cace8dc015e34640` | [internal/stacktrace.md](internal/stacktrace.md) |
+| `go.uber.org/zap/internal/ztest` | 3 | 0 | `sha256-a2e1094076874c4974130d5507dce8d9bcf2e5ce5d1ef6ee16ca68cebf2f3b77` | [internal/ztest.md](internal/ztest.md) |
+| `go.uber.org/zap/zapcore` | 324 | 0 | `sha256-a3374a1cc9d54297923b6477e973af978547a38534cb5d5bbfeff91dffeed584` | [zapcore.md](zapcore.md) |
+| `go.uber.org/zap/zapgrpc` | 35 | 0 | `sha256-800abcfd97651dabe642aca14abdc5884433a7051f9eadcb0344fbf59d5ad3df` | [zapgrpc.md](zapgrpc.md) |
+| `go.uber.org/zap/zapio` | 12 | 0 | `sha256-d2a6a4f063f76171c76fd58507295f8938dbcdd2051d29148926d202adb37b5d` | [zapio.md](zapio.md) |
+| `go.uber.org/zap/zaptest` | 12 | 0 | `sha256-58da6ac981d922d57e80ac1329e9d41addd89b68845ad97776b5f1bdd902d665` | [zaptest.md](zaptest.md) |
+| `go.uber.org/zap/zaptest/observer` | 9 | 0 | `sha256-085effa811bcf33e2b22b455caaaaa8963e12234311add6d4adf7981daeee472` | [zaptest/observer.md](zaptest/observer.md) |
 
 **Total: 786 matched · 0 disclosed** across 12 package(s).
 
