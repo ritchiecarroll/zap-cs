@@ -34,11 +34,17 @@ log.Info("order received", zap.String("customer", "Ann"), zap.Int("items", 3));
 log.Value.Sync();
 ```
 
-It prints (run on linux-x64 on 2026-12-28, with a rehearsal build of this package):
+It prints (run on linux-x64 on 2026-12-28, with this package):
 
 ```text
 {"level":"info","msg":"order received","customer":"Ann","items":3}
 ```
+
+## If something does not work
+
+Open an issue at [go2cs](https://github.com/ritchiecarroll/go2cs/issues/new/choose) with a small program, what it
+prints, and what the same program prints in Go. A fault that the Go module has too belongs to its own project. [Known
+issues](https://go2cs.net/KnownIssues.html) lists what is known, with ways around it.
 
 ## What was tested
 
@@ -84,7 +90,7 @@ and [Limitations](https://go2cs.net/Limitations.html) has the differences in gen
 
 ## Convert it yourself
 
-You need Go 1.26 and the .NET 10 SDK.
+You need the .NET 10 SDK and git. The tool brings the Go it works with.
 
 ```
 dotnet tool install -g go2cs --version 1.26.12.2
@@ -118,8 +124,8 @@ cd src/go.uber.org/zap
 dotnet build go.uber.org.zap.csproj -c Release -p:GoStdLibVersion=1.26.12.2
 ```
 
-The restore takes the `go.*` packages from nuget.org. `-p:GoStdLibVersion=1.26.12.2` pins the go2cs standard-library
-release the package was built against; without it the build takes the newest `1.26.*`.
+This needs the .NET 10 SDK alone. The restore takes the `go.*` packages from nuget.org. `-p:GoStdLibVersion=1.26.12.2`
+pins the go2cs standard-library release the package was built against; without it the build takes the newest `1.26.*`.
 
 ### How it was made
 
